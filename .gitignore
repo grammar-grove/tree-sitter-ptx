@@ -1,8 +1,14 @@
-/target
-
-
-# Added by cargo
-#
-# already existing elements were commented out
-
-#/target
+node_modules/
+build/
+tmp/
+__pycache__/
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
+*.wasm
+*.log
+log.html
+.DS_Store
+/poly.local.toml

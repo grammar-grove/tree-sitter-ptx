@@ -1,0 +1,45 @@
+================================================================================
+module directives
+================================================================================
+.version 7
+.target sm_80
+.address_size 64
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (version_directive
+    (number))
+  (target_directive
+    (target_spec))
+  (address_size_directive
+    (number)))
+
+================================================================================
+global declaration and instruction
+================================================================================
+.global u32 [g] = {1, 2}
+mov.u32 %r1, g
+done:
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (global_declaration
+    (data_type)
+    (identifier)
+    (initializer_list
+      (initializer
+        (number))
+      (initializer
+        (number))))
+  (instruction
+    (opcode)
+    (instruction_modifier)
+    (operand_list
+      (operand
+        (register))
+      (operand
+        (identifier))))
+  (label
+    (identifier)))
